@@ -19,6 +19,7 @@ apt_sources_paths=(
     "./src/apt/01-opentofu.sources"
     "./src/apt/99-debian.sources"
     "./src/apt/00-homelab-prod.sources"
+    "./src/apt/01-github-cli.sources"
 )
 
 apt_preferences_paths=(
